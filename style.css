@@ -1,0 +1,83 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('https://img.freepik.com/free-vector/islamic-background-green-gold_79603-2019.jpg') no-repeat center center/cover;
+  margin: 0;
+  padding: 30px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  max-width: 700px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.header-text {
+  text-align: center;
+  font-family: 'Scheherazade', serif;
+  font-size: 28px;
+  color: #2c3e1f;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #2e2e2e;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #7bb661;
+}
+
+.section-title {
+  background-color: #8cbf75;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #5b7b4d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #45633b;
+}
+
+.valid {
+  border-color: green !important;
+}
+
+.error {
+  border-color: red !important;
+}
+
+.photo-section {
+  text-align: right;
+  margin-bottom: 20px;
+}
